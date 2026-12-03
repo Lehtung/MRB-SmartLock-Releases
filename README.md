@@ -1,6 +1,6 @@
 # MRB-SmartLock – Bản cài đặt
 
-Trang phát hành ứng dụng **MRB-SmartLock**: phần mềm quản lý khóa thông minh và kiểm soát truy cập của MRB (Ban Quản lý Đường sắt Đô thị Hà Nội). Phát triển bởi: LHT-PID2.
+Trang phát hành ứng dụng **MRB-SmartLock**: phần mềm quản lý khóa thông minh và kiểm soát truy cập của MRB (Ban Quản lý Đường sắt Đô thị Hà Nội). Phát triển bởi: tunglh.
 
 Repo này **chỉ chứa file cài đặt (APK)**, không chứa mã nguồn. Ứng dụng tự kiểm tra bản mới tại đây.
 
@@ -31,7 +31,7 @@ Nếu điện thoại báo *"Ứng dụng chưa được cài đặt"* / *"xung 
 ## Dành cho người phát hành
 
 Mỗi bản phát hành:
-- **Tag**: `v` + versionName trong `app/build.gradle` (VD `v2.1.0`).
+- **Tag**: `v` + appVersionName (dòng `def appVersionName` đầu file `app/build.gradle`) (VD `v2.3.1`).
 - **Đính kèm đúng 1 file `.apk`** đã ký bằng khóa phát hành chung (`mrb-smartlock-key.jks`).
 - **Mô tả** ngắn gọn nội dung mới – người dùng thấy đoạn này trong hộp "Có bản cập nhật mới".
 
