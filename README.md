@@ -31,7 +31,8 @@ Nếu điện thoại báo *"Ứng dụng chưa được cài đặt"* / *"xung 
 ## Dành cho người phát hành
 
 Mỗi bản phát hành:
-- **Tag**: `v` + phiên bản trong tên file APK (VD file `MRB-SmartLock-2026.12.04.0830.apk` → tag `v2026.12.04.0830`). Phiên bản tự sinh theo ngày giờ build.
+- **Tên file APK**: `MRB-SmartLock-<phiên bản>.apk` (VD `MRB-SmartLock-2.4.0.apk`), giữ nguyên tên Android Studio xuất ra. Ứng dụng đọc số phiên bản trong tên file để so sánh và tự cập nhật.
+- **Tag**: `v` + số phiên bản đó (VD `v2.4.0`). Số cuối tự tăng mỗi lần build bản phát hành.
 - **Đính kèm đúng 1 file `.apk`** đã ký bằng khóa phát hành chung (`mrb-smartlock-key.jks`).
 - **Mô tả** ngắn gọn nội dung mới – người dùng thấy đoạn này trong hộp "Có bản cập nhật mới".
 
